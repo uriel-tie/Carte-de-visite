@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">carte_de_visite</string>
+    <string name="contact">+225 0566167538</string>
+    <string name="social_media">\@uriel-tie</string>
+    <string name="email">urielsoholi03@gmail.com</string>
+    <string name="des_email">Email</string>
+    <string name="des_social_media">Social media</string>
+    <string name="des_contact">contact</string>
+    <string name="fonction">Étudiant</string>
+    <string name="nom">Soholi Bi thié Uriel</string>
+    <string name="des_logo">Logo android</string>
+</resources>
